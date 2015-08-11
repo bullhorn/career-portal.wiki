@@ -1,5 +1,3 @@
-## Downloading and Configuring
-
 The first step in the hosting process is to download and configure a Bullhorn Career Portal release package, as described below:
 
 **1. Download the latest stable release of the Bullhorn Career Portal**
