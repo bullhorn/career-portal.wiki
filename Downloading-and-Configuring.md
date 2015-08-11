@@ -31,6 +31,6 @@ Save the file.
 
 ***
 
-That's it! Your configured career portal package is ready to be uploaded to your site host. See the `Uploading` pages for more information on completing the hosting process.
+That's it! Your configured Bullhorn Career Portal package is ready to be uploaded to your site host. See the `Uploading` pages for more information on completing the hosting process.
 
 
