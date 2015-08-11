@@ -10,7 +10,7 @@ The latest stable version of the Bullhorn Career Portal can be found under the `
 
 **2. Extract Bullhorn Career Portal files from the Zip Archive**
 
-Locate the downloaded Zip Archive from step (1). Extract its contents to the same location on your hard drive. On Microsoft Windows, this can be done by right-clicking on the saved Zip file and selecting 'Extract All...' from the context menu.
+Locate the downloaded Zip Archive from step (1). Extract its contents to the same location on your hard drive. On Microsoft Windows, this can be done by right-clicking on the saved Zip file and selecting `Extract All...` from the context menu.
 
 ***
 
@@ -21,9 +21,9 @@ Navigate to the extracted folder and open the `app.json` file up in a text edito
 ![app.json configuration template](media/AppConfig.png)
 
 Locate and update the following values:
-* `[ COMPANY NAME HERE ]` -> A string representing the name of your company, or another identifier which will appear in the masthead of the portal list and card view.
-* `[ CORP TOKEN HERE ]` -> A string which identifies your company when accessing the Bullhorn REST API. This information can be provided by a Bullhorn Customer Specialist.
-* `[ SWIMLANE HERE ]` -> A quoted number which identifies the production environment for your company's ATS/CRM instance. This information can be provided by a Bullhorn Customer Specialist.
+* `[ COMPANY NAME HERE ]` - A string representing the name of your company, or another identifier which will appear in the masthead of  list and card view.
+* `[ CORP TOKEN HERE ]` - A string which identifies your company when accessing the Bullhorn REST API. This information can be provided by a Bullhorn Customer Specialist.
+* `[ SWIMLANE HERE ]` - A quoted number which identifies the production environment for your company's ATS/CRM instance. This information can be provided by a Bullhorn Customer Specialist.
 
 Once configured, your 'app.json' file will look similar to the following:
 
