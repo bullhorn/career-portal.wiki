@@ -4,6 +4,6 @@ One way to consume the Bullhorn Career Portal is to download, configure and uplo
 
 * [[Downloading and Configuring|Hosting: Downloading-and-Configuring]]
 * Uploading
-    * Generic Site Host via FTP
-    * Amazon AWS S3
-    * Azure Websites
+    * [[Generic Site Host via FTP|Hosting: Generic Site Host via FTP]]
+    * [[Amazon AWS S3|Hosting: Amazon AWS S3]]
+    * [[Azure Websites|Hosting: Azure Websites]]
