@@ -2,19 +2,32 @@ The first step in the hosting process is to download and configure a Bullhorn Ca
 
 **1. Download the latest stable release of the Bullhorn Career Portal**
      
-The latest stable version of the Bullhorn Career Portal can be found under the `Releases` topic at the [Bullhorn Career Portal GitHub Home Page](https://github.com/bullhorn/career-portal). Click on the `Latest Stable Release` link, which will navigate you to a release page. Click on the `Source Code (zip)` link; your browser will download and save a Zip Archive onto your hard drive.
+The latest stable version of the Bullhorn Career Portal can be found under the `Releases` topic at the [Bullhorn Career Portal GitHub Home Page](https://github.com/bullhorn/career-portal). Click on the `Latest Stable Release` link:
+
+![releases topic](media/ReleasesTopic.png)
+
+The `Release Page` will display. Click the `Source code` link and your browser will download and save a Zip archive onto your hard drive. Make note of where the archive was saved:
+
+![release page](media/ReleasePage.png)
 
 ***
 
 **2. Extract Bullhorn Career Portal files from the Zip Archive**
 
-Locate the downloaded Zip Archive from step (1). Extract its contents to the same location on your hard drive. On Microsoft Windows, this can be done by right-clicking on the saved Zip file and selecting `Extract All...` from the context menu.
+Locate the downloaded Zip Archive from step (1) in Windows File Explorer or other file system viewer. Extract its contents to the same location on your hard drive. On Microsoft Windows, this can be done by right-clicking on the saved Zip file and selecting `Extract All...` from the context menu:
+
+![extract a zip archive](media/ExtractZip.png)
+
 
 ***
 
 **3. Configure settings in the application configuration file**
 
-Navigate to the extracted folder and open the `app.json` file up in a text editor such as Microsoft Notepad. The file contents will look like this:
+Navigate to the extracted folder and open the `app.json` file up in a text editor such as Microsoft Notepad:
+
+![open the app config file](media/OpenInNotepad.png)
+
+ The file contents will look like this:
 
 ![app.json configuration template](media/AppConfig.png)
 
@@ -31,6 +44,6 @@ Save the file.
 
 ***
 
-That's it! Your configured Bullhorn Career Portal package is ready to be uploaded to your site host. See the `Uploading` pages for more information on completing the hosting process.
+**That's it!** Your configured Bullhorn Career Portal package is ready to be uploaded to your site host. See the `Uploading` pages for more information on completing the hosting process.
 
 
