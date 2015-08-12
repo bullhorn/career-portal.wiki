@@ -1,5 +1,7 @@
 The first step in the hosting process is to download and configure a Bullhorn Career Portal release package, as described below:
 
+***
+
 **1. Download the latest stable release of the Bullhorn Career Portal**
      
 The latest stable version of the Bullhorn Career Portal can be found under the `Releases` topic at the [Bullhorn Career Portal GitHub Home Page](https://github.com/bullhorn/career-portal). Click on the `Latest Stable Release` link:
