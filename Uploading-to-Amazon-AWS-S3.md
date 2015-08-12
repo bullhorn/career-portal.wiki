@@ -1,10 +1,10 @@
-The second step in the hosting process is to upload the configured Bullhorn Career Portal release package to a website hosting service. The following guide walks through the process of uploading to an Amazon AWS S3 host:
+The second step in the deployment process is to upload the configured Bullhorn Career Portal release package to a website hosting service. The following guide walks through the process of uploading to an Amazon AWS S3 host:
 
 ***
 
 **1. Create or sign into an Amazon AWS Account**
 
-Hosting the Bullhorn Career Portal on Amazon AWS requires the use of the S3 bucket service. If you do not already have an Amazon AWS account, [create one here](http://aws.amazon.com).
+Hosting the Bullhorn Career Portal on Amazon AWS requires the use of the S3 bucket service. If you do not already have an Amazon AWS account, **[create one here](http://aws.amazon.com)**.
 
 ***
 
@@ -38,7 +38,7 @@ Make sure your bucket is selected in the `All Buckets` list view on the left sid
 
 **5. Modify S3 Bucket Permissions for Internet Access**
 
-In order for internet users to see the contents of your S3 bucket, read-only permissions must be granted to anonymous users. Reference [Amazon's bucket policy pages](https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2) for full details.
+In order for everyone to see the contents of your S3 bucket, read-only permissions must be granted to anonymous users. Reference **[Amazon's bucket policy pages](https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2)** for full details.
 
 The template policy for anonymous access looks like this (notice the `[ YOUR BUCKET NAME HERE ]` token):
 
@@ -61,13 +61,13 @@ To set up the bucket policy, expand the `Permissions` section in the `Properties
 
 ***
 
-**6. Upload the Bullhorn Career Portal package to the S3 Bucket**
+**6. Upload Bullhorn Career Portal package to the S3 Bucket**
 
 Click the newly created bucket in the `All Buckets` list on the S3 Management Console. The bucket contents display, with a `The bucket is empty` message. Click `Actions --> Upload`, then `Add Files` buttons. Navigate to the location of your extracted and configured Bullhorn Career Portal package from the `Download and Configure` step, and select the files to upload. You can upload multiple files at once. Click the `Start Upload` button:
 
 ![S3 file upload](media/S3FileUpload.png)
 
-Repeat this process for each subfolder in the Bullhorn Career Portal package (each must be done seperately). When complete, the bucket should look like this:
+Repeat this process for each subfolder in the Bullhorn Career Portal package (each must be done seperately). When complete, the bucket should look similar this:
 
 ![S3 bucket](media/S3Bucket.png)
 
@@ -75,17 +75,17 @@ Repeat this process for each subfolder in the Bullhorn Career Portal package (ea
 
 **7. Test your Bullhorn Career Portal**
 
-Navigate back to the S3 Management Console by clicking the `All Buckets` link. Select the newly created bucket, open the `Properties` pane, expand the `Static Website Hosting` section and click on the `Endpoint` link. The S3 Management Console will open the Bullhorn Career Portal in a new tab. Verify the portal is displaying jobs published via the Bullhorn ATS/CRM JobCast screen.
+Navigate back to the S3 Management Console by clicking the `All Buckets` link. Select the newly created bucket, open the `Properties` pane, expand the `Static Website Hosting` section and click on the `Endpoint` link. The S3 Management Console will open Bullhorn Career Portal in a new browser tab. Verify the portal is displaying jobs published via the Bullhorn ATS/CRM JobCast screen.
 
 ***
 
 **8. Optional - Set up a custom domain name**
 
-The URL which acts as the endpoint for your Amazon AWS S3 Career Portal is determined by the Amazon AWS S3 service, and can be cumbersome to type in. If you own your a custom domain name, for example acmerecruiters.com, you can modify your DNS entries to point a sub-domain, for example careers.acmerecruiters.com, to your Amazon AWS S3 Career Portal instead of using the default URL. For detailed instructions, see Amazon's [Setting Up a Static Website Using a Custom Domain](https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html).
+The URL which acts as the endpoint for your Amazon AWS S3 Career Portal is determined by the Amazon AWS S3 service, and can be cumbersome to type in. If you own your a custom domain name, for example acmerecruiters.com, you can modify your DNS entries to point a sub-domain, for example careers.acmerecruiters.com, to your Amazon AWS S3 Career Portal instead of using the default URL. For detailed instructions, see Amazon's **[Setting Up a Static Website Using a Custom Domain](https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html)**.
 
 ***
 
-**That's it!** Your configured Bullhorn Career Portal package is uploaded and ready for use!
+**That's it!** Your configured Bullhorn Career Portal is uploaded and ready for use!
 
 
 
