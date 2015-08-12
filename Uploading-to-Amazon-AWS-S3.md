@@ -36,7 +36,7 @@ Make sure your bucket is selected in the `All Buckets` list view on the left sid
 
 ***
 
-**5. Modify S3 Bucket Permissions for Internet Access **
+**5. Modify S3 Bucket Permissions for Internet Access**
 
 In order for internet users to see the contents of your S3 bucket, read-only permissions must be granted to anonymous users. Reference [Amazon's bucket policy pages](https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2) for full details.
 
@@ -79,7 +79,7 @@ Navigate back to the S3 Management Console by clicking the `All Buckets` link. S
 
 ***
 
-**7. Optional - Set up a custom domain name**
+**8. Optional - Set up a custom domain name**
 
 The URL which acts as the endpoint for your Amazon AWS S3 Career Portal is determined by the Amazon AWS S3 service, and can be cumbersome to type in. If you own your a custom domain name, for example acmerecruiters.com, you can modify your DNS entries to point a sub-domain, for example careers.acmerecruiters.com, to your Amazon AWS S3 Career Portal instead of using the default URL. For detailed instructions, see Amazon's [Setting Up a Static Website Using a Custom Domain](https://docs.aws.amazon.com/AmazonS3/latest/dev/website-hosting-custom-domain-walkthrough.html).
 
