@@ -14,7 +14,7 @@ Once logged into your hosting account, search for "Control Panel", "cPanel", "Up
 
 ***
 
-**4. Create a Directory to Host Bullhorn Career Portal Content**
+**3. Create a Directory to Host Bullhorn Career Portal Content**
 
 Using your provider's control panel interface, navigate to the root directory of your website and create a directory named `careerportal` or similar.
 
@@ -22,13 +22,13 @@ The directory will will act as the root path to the Bullhorn Career Portal. For 
 
 ***
 
-**5. Upload Bullhorn Career Portal package to the Control Panel Directory**
+**4. Upload Bullhorn Career Portal package to the Control Panel Directory**
 
 Navigate to the newly created directory in the provider's control panel interface. Upload all directory and file contents from the location of your extracted and configured Bullhorn Career Portal package via the `Download and Configure` step, using commands that control panel provides. When the upload is complete, the control panel's contents should be identical with local directory contents.
 
 ***
 
-**6. Test your Bullhorn Career Portal**
+**5. Test your Bullhorn Career Portal**
 
 Navigate to your website in a browser, paying careful attention to ensure that the Bullhorn Career Portal control panel root directory is included in the URL; for example, `http://www.example.com/careerportal`. Verify the portal is displaying jobs published via the Bullhorn ATS/CRM JobCast screen.
 
