@@ -40,13 +40,13 @@ Navigate to the newly created directory in the `Remote Site` or similar panel in
 
 When the transfer is complete, your local directory should appear identical to your remote directory:
 
-![FTP Transfer](media/FilezillaTransfer.png)
+![FTP Transfer](media/FileZillaTransfer.png)
 
 ***
 
 **6. Test your Bullhorn Career Portal**
 
-Navigate to your website in a browser, paying careful attention to ensure that the Bullhorn Career Portal FTP root directory is included in the URL; for example,(`http://www.example.com/careerportal`. Verify the portal is displaying jobs published via the Bullhorn ATS/CRM JobCast screen.
+Navigate to your website in a browser, paying careful attention to ensure that the Bullhorn Career Portal FTP root directory is included in the URL; for example,`http://www.example.com/careerportal`. Verify the portal is displaying jobs published via the Bullhorn ATS/CRM JobCast screen.
 
 ***
 
