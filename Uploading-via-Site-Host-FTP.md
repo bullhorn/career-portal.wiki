@@ -36,9 +36,9 @@ The directory will will act as the root path to the Bullhorn Career Portal. For 
 
 **5. Upload Bullhorn Career Portal package to the FTP Directory**
 
-Navigate to the newly created directory in the `Remote Site` or similar panel in your FTP client. Naviate to the location of your extracted and configured Bullhorn Career Portal package from the `Download and Configure` step in the `Local Site` or similar panel in your FTP client. Drag and drop each directory and file from the `Local Site` or similar panel to the `Remote Site` or similar panel in your FTP client.
+Navigate to the newly created directory in the `Remote Site` or similar panel in your FTP client. Navigate to the location of your extracted and configured Bullhorn Career Portal package from the `Download and Configure` step in the `Local Site` or similar panel in your FTP client. Drag and drop each directory and file from the `Local Site` or similar panel to the `Remote Site` or similar panel in your FTP client.
 
-When the transfer is complete, your local directory should appear identical to your remote directory:
+When the transfer is complete, your remote directory should appear identical to your local directory:
 
 ![FTP Transfer](media/FileZillaTransfer.png)
 
