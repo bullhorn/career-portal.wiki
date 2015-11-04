@@ -3,7 +3,7 @@ The first step in the deployment process is to download and configure a Bullhorn
 ***
 
 **1. Download the latest release of Bullhorn Career Portal**
-     
+
 The latest stable version of Bullhorn Career Portal can be found under the `Releases` topic at the **[Bullhorn Career Portal GitHub Home Page](https://github.com/bullhorn/career-portal)**. Click on the `Latest Release` link:
 
 ![releases topic](media/ReleasesTopic.png)
@@ -39,6 +39,14 @@ Locate and update the following values:
 * `[ SWIMLANE HERE ]` - A quoted number which identifies the production environment for your company's ATS/CRM instance. This information can be provided by a Bullhorn Customer Specialist.*
 
 *_This information must be obtained from Bullhorn Customer Support by creating a support ticket using the Bullhorn Resource Center. To create a support ticket, log into Bullhorn and navigate to Menu --> Support --> Bullhorn Resource Center._
+
+By default, your Bullhorn Career Portal is configured with a display language and date format in accordance with the `en-US` (English - United States) locale. To localize your Bullhorn Career Portal to a language and date format matching your region, change the value of the `defaultLocale` configuration key to one of the following:
+
+* `en-GB` - English (United Kingdom)
+* `en-EU` - English (European Union)
+* `fr-FR` - French (France)
+
+If you require support for a locale not listed here, please submit a **[GitHub issue](https://github.com/bullhorn/career-portal/issues)**.
 
 Once configured, your 'app.json' file will look similar to the following:
 
