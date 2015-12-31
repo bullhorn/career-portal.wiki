@@ -48,6 +48,22 @@ By default, your Bullhorn Career Portal is configured with a display language an
 
 If you require support for a locale not listed here, please submit a **[GitHub issue](https://github.com/bullhorn/career-portal/issues)**.
 
+Bullhorn Career Portal supports [Apply with LinkedIn](https://developer.linkedin.com/docs/apply-with-linkedin). This feature allows users to apply to jobs with
+their LinkedIn profile instead of manually uploading a resume. To enable this feature, you need to [register as a LinkedIn integration partner](https://developer.linkedin.com/partner-programs/apply),
+[create and configure a new LinkedIn partner application](https://www.linkedin.com/developer/apps/new) and configure an additional value in `app.json`:
+
+* `[ CLIENTID HERE ]` - A string representing the LinkedIn Authentication Client Id  for a given LinkedIn partner application
+
+Registering as a LinkedIn integration partner can take up to 15 days. When configuring your newly created LinkedIn partner application, select `r_fullprofile`, `r_contactinfo` and `r_emailaddress`
+default application permissions (located on the Authentication page) for best results. Additionally, you will need to whitelist the domain(s) where your Bullhorn Career Portal is hosted by adding one
+or more values to the `Valid SDK Domains` input located on the JavaScript Settings page.
+
+Apply with LinkedIn is an optional feature and may be activated at any time. Activating this feature does not preclude users from applying via resume upload if they so choose. If you do not provide
+a value for the `[ CLIENTID HERE ]` configuration token, the Apply with LinkedIn feature will not be activated, and users may still apply via resume upload.
+
+Unfortunately, LinkedIn's JS SDK is incompatible with iOS 5+ due to the way that Javascript is paused during cross-window communication processes. Therefore, the Apply with LinkedIn feature is not supported
+in that runtime environment. Users will experience an apply workflow that simply excludes the Apply with LinkedIn feature.
+
 Once configured, your 'app.json' file will look similar to the following:
 
 ![app.json configuration example](media/ConfigExample.png)

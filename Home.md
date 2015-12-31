@@ -14,10 +14,21 @@ The first step of the process is to download the website files from GitHub and e
 
 **2. Upload to Site Host**
 
-The details of the second step are particular to the service hosting your website, but the general process is the same; connect to the site host's web-based control panel and upload the files downloaded in step (1), or connect to an FTP endpoint provided by the the site host and upload files downloaded in step (1). The following wiki pages walk through this step with a different (or generic) hosting service:
+The details of the second step are particular to the service hosting your website, but the general process is the same; connect to the site host's web-based control panel and upload the files downloaded in step (1), or connect to an FTP endpoint provided by the the site host and upload files downloaded in step (1).
+
+For best results, host your Bullhorn Career Portal on a site that supports SSL (indicated by the leading 'https://' protocol in the the hosted URL). Hosting Bullhorn Career Portal on a non-SSL site may result in
+mixed-mode security messages or content blocking on certain devices.
+
+The following video details upload instructions for generic (FTP-based) hosting services:
+
+![General File Upload via Site Host FTP](media/GeneralFileUploadSiteHostFTP.mp4)
+
+Additionally, the following wiki pages walk through this step with specific and generic hosting services:
 
 * **[[General File Upload via Site Host Control Panel|Uploading via Site Host Control Panel]]**
 * **[[General File Upload via Site Host FTP|Uploading via Site Host FTP]]**
 * **[[GoDaddy|Uploading to GoDaddy]]**
 * **[[Amazon AWS S3|Uploading to Amazon AWS S3]]**
 * **[[Azure Websites|Uploading to Azure Websites]]**
+
+Additionally, the following video provides
