@@ -23,12 +23,10 @@ The following video details upload instructions for generic (FTP-based) hosting 
 
 ![General File Upload via Site Host FTP](media/GeneralFileUploadSiteHostFTP.mp4)
 
-Additionally, the following wiki pages walk through this step with specific and generic hosting services:
+Additionally, the following wiki pages walk through this step with specific hosting services:
 
 * **[[General File Upload via Site Host Control Panel|Uploading via Site Host Control Panel]]**
 * **[[General File Upload via Site Host FTP|Uploading via Site Host FTP]]**
 * **[[GoDaddy|Uploading to GoDaddy]]**
 * **[[Amazon AWS S3|Uploading to Amazon AWS S3]]**
 * **[[Azure Websites|Uploading to Azure Websites]]**
-
-Additionally, the following video provides
