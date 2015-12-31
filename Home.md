@@ -19,11 +19,7 @@ The details of the second step are particular to the service hosting your websit
 For best results, host your Bullhorn Career Portal on a site that supports SSL (indicated by the leading 'https://' protocol in the the hosted URL). Hosting Bullhorn Career Portal on a non-SSL site may result in
 mixed-mode security messages or content blocking on certain devices.
 
-The following video details upload instructions for generic (FTP-based) hosting services:
-
-![General File Upload via Site Host FTP](media/GeneralFileUploadSiteHostFTP.mp4)
-
-Additionally, the following wiki pages walk through this step with specific hosting services:
+The following wiki pages walk through this step with specific (and generic) hosting services:
 
 * **[[General File Upload via Site Host Control Panel|Uploading via Site Host Control Panel]]**
 * **[[General File Upload via Site Host FTP|Uploading via Site Host FTP]]**
