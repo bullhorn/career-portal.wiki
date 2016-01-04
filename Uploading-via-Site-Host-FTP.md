@@ -1,4 +1,6 @@
-The second step in the deployment process is to upload the configured Bullhorn Career Portal release package to a website hosting service. FTP (File Transfer Protocol) is a popular way to upload files to a hosting account.  The following guide walks through the process of uploading the Bullhorn Career Portal package to a website host via FTP:
+The second step in the deployment process is to upload the configured Bullhorn Career Portal release package to a website hosting service. FTP (File Transfer Protocol) is a popular way to upload files to a hosting account. The following guide walks through the process of uploading the Bullhorn Career Portal package to a website host via FTP:
+
+[![Gerneral File Upload via Site Host FTP](media/GeneralFileUploadSiteHostFTP.png)](https://www.youtube.com/watch?v=ox5Kbqgm0io)
 
 ***
 
