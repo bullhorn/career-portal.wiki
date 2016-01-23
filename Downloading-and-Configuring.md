@@ -59,7 +59,7 @@ Registering as a LinkedIn integration partner can take up to 15 days. When confi
 default application permissions (located on the Authentication page) for best results. Additionally, you will need to whitelist the domain(s) where your Bullhorn Career Portal is hosted by adding one
 or more values to the `Valid SDK Domains` input located on the JavaScript Settings page.
 
-**Unable to register as a partner with LinkedIn?**
+> Unable to register as a partner with LinkedIn?
 
 Our platform is still compatible without the partner registration; however, the data a partner can request is far more robust than the information that a non-partner can request. For example: as a partner LinkedIn will grant you access to all previous positions for a user that applies with their LinkedIn. As a non-partner, you will only be granted access to their last position. There are dozens of other data fields omitted, so it's advantageous to become a LinkedIn Partner by following the steps above.
 
