@@ -79,6 +79,8 @@ Once configured, your 'app.json' file will look similar to the following:
 
 Save the file.
 
+Additionally, you will need to whitelist the domain(s) where your Bullhorn Career Portal is hosted by adding one or more values to the Valid SDK Domains input located on the JavaScript Settings page.
+
 ***
 
 **That's it!** Your configured Bullhorn Career Portal package is ready to be uploaded to your site host. See the `Uploading` pages for more information on completing the hosting process.
