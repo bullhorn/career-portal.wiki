@@ -73,13 +73,13 @@ Our platform is still compatible without the partner registration; however, the 
 
 To obtain a Client ID from LinkedIn without becoming a partner, sign up for a developer account in their [developer portal](https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fdeveloper%2Fapps&fromSignIn=true&trk=uno-reg-join-sign-in). **Note:** *You will need to be signed in with your account to get to this section.* From there, click on the Create Application button. Once all the information for an application has been filled out, you will be given a developer `Client ID`. Make sure to check the boxes to get the `r_basicprofile ` and `r_emailaddress` permissions and save your new Application. Take that `Client ID` and add it to your `app.json`.
 
+Additionally, you will need to whitelist the domain(s) where your Bullhorn Career Portal is hosted by adding one or more values to the Valid SDK Domains input located on the JavaScript Settings page.
+
 Once configured, your 'app.json' file will look similar to the following:
 
 ![app.json configuration example](media/ConfigExample.png)
 
 Save the file.
-
-Additionally, you will need to whitelist the domain(s) where your Bullhorn Career Portal is hosted by adding one or more values to the Valid SDK Domains input located on the JavaScript Settings page.
 
 ***
 
