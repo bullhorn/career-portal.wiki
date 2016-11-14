@@ -82,10 +82,6 @@ To request access to more complete LinkedIn information from your applicants, su
 
 >LinkedIn Client ID (API key) - abcd1234
 
-##### iOS 5+ Incompatibility
-
-Please note that LinkedIn's JS SDK is incompatible with iOS 5+ due to the way that Javascript is paused during cross-window communication processes. Therefore, the Apply with LinkedIn feature is not supported
-in that runtime environment. iOS users will experience an apply workflow that simply excludes the Apply with LinkedIn feature. Android and desktop users are unaffected by this limitation. 
 
 ###Check your app.json file
 
