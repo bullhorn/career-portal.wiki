@@ -50,32 +50,46 @@ If you require support for a locale not listed here, please submit a **[GitHub i
 
 ###Apply with LinkedIn
 
-Bullhorn Career Portal supports [Apply with LinkedIn](https://developer.linkedin.com/docs/apply-with-linkedin). This feature allows users to apply to jobs with their LinkedIn profile instead of manually uploading a resume. To enable this feature, you need to [register as a LinkedIn integration partner](https://developer.linkedin.com/partner-programs/apply),
-[create and configure a new LinkedIn partner application](https://www.linkedin.com/developer/apps/new) and configure an additional value in `app.json`:
-
-* `[ CLIENTID HERE ]` - A string representing the LinkedIn Authentication Client Id  for a given LinkedIn partner application
-
-Registering as a LinkedIn integration partner can take up to 15 days. When configuring your newly created LinkedIn partner application, select `r_fullprofile`, `r_contactinfo` and `r_emailaddress`
-default application permissions (located on the Authentication page) for best results. Additionally, you will need to whitelist the domain(s) where your Bullhorn Career Portal is hosted by adding one
-or more values to the `Valid SDK Domains` input located on the JavaScript Settings page.
+Bullhorn Career Portal supports [Apply with LinkedIn](https://developer.linkedin.com/docs/apply-with-linkedin). This feature allows users to apply to jobs with their LinkedIn profile instead of manually uploading a resume. 
 
 Apply with LinkedIn is an optional feature and may be activated at any time. Activating this feature does not preclude users from applying via resume upload if they so choose. If you do not provide
 a value for the `[ CLIENTID HERE ]` configuration token, the Apply with LinkedIn feature will not be activated, and users may still apply via resume upload.
 
+1. To enable this feature, navigate to https://developer.linkedin.com/ and select `My Apps.` If you are not already logged into LinkedIn, you will need to enter your credentials to proceed. Once you are logged in, select `Create Application` to begin your Apply with LinkedIn setup.
+
+2. From the `Create a New Application` page, enter your `Company Name` and `Name` - these fields can contain the same value, but the `Name` field represents what applicants will see when using the App on your portal: “[Name] would like to access some of your LinkedIn info.” 
+
+3. Enter the `Description` of your application as “Apply with LinkedIn for Bullhorn Career Portal.” Supply a square logo meeting the requested specifications, and enter the `Website URL` for your career portal in the format of https://www.domain.com/directory or https://directory.domain.com, referencing the directory to which you will upload the portal.
+
+4. Select “Jobs and Recruiting” for `Application Use` and “Browser Locale Setting” for `Legal Agreement Language,` then specify contact information for your company in the `Business Phone` and `Business Email` fields. Click `Update` to save and proceed.
+
+5. Once the initial application information has been updated, you will be directed to the `Authentication` page, where you will see the `Client ID` at the top. Copy this `Client ID` into your app.json file in place of `[ CLIENTID HERE ]` under the “integrations > linkedin” section. Default Application Permissions on the `Authentication` page should include `r_basicprofile` and `r_emailaddress,` but if these items are not checked, check them and click `Update` at the bottom of the page. 
+
+6. Finally, before you leave the LinkedIn developer site, select the `JavaScript` option in the left side menu to add the Website URL for your career portal to the `Valid SDK Domains` list. Ensure that you click `Add` and then `Update` to save your URL and whitelist it for use. 
+
+To request access to more complete LinkedIn information from your applicants, such as `r_fullprofile` and `r_contactinfo,` send an email as outlined below, replacing the sample values in the message body with your own information. These additional application permissions provide more complete work history and contact information for the applicant when available. 
+
+>To: bullhorn@linkedin.com
+
+>Subject: Please enable my Client ID for Apply with LinkedIn with Bullhorn
+
+
+>Company Name -  ACME Staffing
+
+>Contact Full Name - Jane Acme
+
+>Contact E-Mail - jane@domain.com
+
+>LinkedIn Client ID (API key) - abcd1234
+
 ##### iOS 5+ Incompatibility
 
-Unfortunately, LinkedIn's JS SDK is incompatible with iOS 5+ due to the way that Javascript is paused during cross-window communication processes. Therefore, the Apply with LinkedIn feature is not supported
-in that runtime environment. Users will experience an apply workflow that simply excludes the Apply with LinkedIn feature.
+Please note that LinkedIn's JS SDK is incompatible with iOS 5+ due to the way that Javascript is paused during cross-window communication processes. Therefore, the Apply with LinkedIn feature is not supported
+in that runtime environment. iOS users will experience an apply workflow that simply excludes the Apply with LinkedIn feature. Android and desktop users are unaffected by this limitation. 
 
-##### Unable to register as a partner with LinkedIn?
+###Check your app.json file
 
-Our platform is still compatible without the partner registration; however, the data a partner can request is far more robust than the information that a non-partner can request. For example: as a partner LinkedIn will grant you access to all previous positions for a user that applies with their LinkedIn. As a non-partner, you will only be granted access to their last position. There are dozens of other data fields omitted, so it's advantageous to become a LinkedIn Partner by following the steps above. 
-
-To obtain a Client ID from LinkedIn without becoming a partner, sign up for a developer account in their [developer portal](https://www.linkedin.com/uas/login?session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fdeveloper%2Fapps&fromSignIn=true&trk=uno-reg-join-sign-in). **Note:** *You will need to be signed in with your account to get to this section.* From there, click on the Create Application button. Once all the information for an application has been filled out, you will be given a developer `Client ID`. Make sure to check the boxes to get the `r_basicprofile ` and `r_emailaddress` permissions and save your new Application. Take that `Client ID` and add it to your `app.json`.
-
-Additionally, you will need to whitelist the domain(s) where your Bullhorn Career Portal is hosted by adding one or more values to the Valid SDK Domains input located on the JavaScript Settings page.
-
-Once configured, your 'app.json' file will look similar to the following:
+Once configured, your app.json file will look similar to the following. Please note that the brackets in the default file should be removed where you have added values for `corpToken,` `swimlane,` and `clientId.`
 
 ![app.json configuration example](media/ConfigExample.png)
 
@@ -83,5 +97,5 @@ Save the file.
 
 ***
 
-**That's it!** Your configured Bullhorn Career Portal package is ready to be uploaded to your site host. See the `Uploading` pages for more information on completing the hosting process.
+**That's it!** Your configured Bullhorn Career Portal package is ready to be uploaded to your site host. See the `Uploading` pages for more information on completing the hosting process. Directions are not provided for every possible site host, but Uploading via Site Host FTP is the easiest and most commonly accessible option.
 
