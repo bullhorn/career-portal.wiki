@@ -23,6 +23,5 @@ The following wiki pages walk through this step with specific (and generic) host
 
 * **[[General File Upload via Site Host Control Panel|Uploading via Site Host Control Panel]]**
 * **[[General File Upload via Site Host FTP|Uploading via Site Host FTP]]**
-* **[[GoDaddy|Uploading to GoDaddy]]**
 * **[[Amazon AWS S3|Uploading to Amazon AWS S3]]**
 * **[[Azure Websites|Uploading to Azure Websites]]**
