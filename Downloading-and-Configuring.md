@@ -48,11 +48,11 @@ By default, your Bullhorn Career Portal is configured with a display language an
 
 If you require support for a locale not listed here, please submit a **[GitHub issue](https://github.com/bullhorn/career-portal/issues)**.
 
-###Voluntary EEOC/OFCCP data collection
+**Voluntary EEOC/OFCCP data collection**
 
 With the v2.0.0 release, you can elect to solicit self-identification data from your candidates by setting various EEOC parameters ("genderRaceEthnicity," "veteran," "disability") to TRUE in the app.json file. If displayed, these fields will be required, but the respondent can select "I choose not to self identify." We recommend you check the eeoc.json values in the res/en-US folder to ensure they match the values in your Bullhorn field maps.
 
-###Apply with LinkedIn
+**Apply with LinkedIn**
 
 Bullhorn Career Portal supports [Apply with LinkedIn](https://developer.linkedin.com/docs/apply-with-linkedin). This feature allows users to apply to jobs with their LinkedIn profile instead of manually uploading a resume. 
 
