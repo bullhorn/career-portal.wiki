@@ -2,22 +2,36 @@
 ## Method 1
 
  **1.  Navigate to your WordPress admin page**
+
   The page is usually located at `[wordpress root]/wp-admin/`
+
  **2. Under Plugins, click "add new"**
+
  ![Wordpress Admin Page](media/AddNewPlugin.PNG)
+
  **3. In the plugin search bar search for for the Bullhorn Career Portal Wordpress Plugin**
+
  ![Plugin Search](media/BullhornPlugin.PNG)
+
  **4. Click install now on the option by Bullhorn**
+
  **5. Click Activate**
+
  **6. Next, Navigate to the Career Portal page under plugins.**  
+
  ![Wordpress Navigation](media/CareerPortalPage.PNG)
+
  **7. Enter in your Configuration Information**
+
  In the fields on the page, please enter the corresponding information for your Bullhorn environment that you have received from Bullhorn Support such as corporate token and swimlane.
+
  ![Plugin Edit Page](media/PluginEditPage.PNG)
+
+
+
 ***
- Once that is done you will want to add the the `[OSCP]` shortcode to any page to embed the plugin
-***
- Your portal will also be accessible at `[wordpress root]/wp-content/plugins/bullhorn-oscp` to be linked from
+*  Once that is done you will want to add the the `[OSCP]` shortcode to any page to embed the plugin
+*  Your portal will also be accessible at `[wordpress root]/wp-content/plugins/bullhorn-oscp` to be linked from
 
 ## Method 2
 The steps are extremely similar to Method 1, it will be easier to edit and upload a customized portal using these steps.
