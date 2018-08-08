@@ -10,6 +10,8 @@ Bullhorn Career Portal is designed to be hosted on any server platform capable o
 
 The first step of the process is to download the website files from GitHub and edit a handful of values in a configuration file. The **[[Downloading and Configuring|Downloading-and-Configuring]]** wiki page walks through this step.
 
+If you use WordPress, you may be interested in using our easy to install plugin.  To find steps to do so you will want to utilize our **[[Using the Career Portal On Wordpress|Using-the-Bullhorn-Career-Portal-on-Wordpress]]** wiki page walks through this step.  This will allow you to skip step 2.
+
 ***
 
 **2. Upload to Site Host**
