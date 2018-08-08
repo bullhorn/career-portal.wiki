@@ -1,4 +1,4 @@
-Note: if you have previously installed a similar plugin, you will first need to delete the plugin, then install this one. This will insure you have the most up to date version of The Bullhorn Career Portal in your WordPress environment
+> _`Note: if you have previously installed a similar plugin, you will first need to delete the plugin, then install this one. This will insure you have the most up to date version of The Bullhorn Career Portal in your WordPress environment`_
 
 ## Method 1
 
