@@ -1,3 +1,4 @@
+Note: if you have previously installed a similar plugin, you will first need to delete the plugin, then install this one. This will insure you have the most up to date version of The Bullhorn Career Portal in your WordPress environment
 
 ## Method 1
 
@@ -44,5 +45,7 @@ The steps are extremely similar to Method 1, it will be easier to edit and uploa
  7. Enter in your Configuration Information
  8. Once that is done you will want to add the the `[OSCP]` shortcode to any page to embed the plugin 
  9. Your portal will also be accessible at `[wordpress root]/wp-content/plugins/bullhorn-oscp` to be linked from
+
+
 
 
