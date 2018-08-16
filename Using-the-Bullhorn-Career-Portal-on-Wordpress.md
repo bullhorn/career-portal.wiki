@@ -10,7 +10,7 @@
 
  ![Wordpress Admin Page](media/AddNewPlugin.PNG)
 
- **3. In the plugin search bar search for for the Bullhorn Career Portal Wordpress Plugin**
+ **3. In the plugin search bar search for the Bullhorn Career Portal Wordpress Plugin**
 
  ![Plugin Search](media/BullhornPlugin.PNG)
 
