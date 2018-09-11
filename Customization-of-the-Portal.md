@@ -1,4 +1,4 @@
-The career portal is an application that you are able to self host that was built with Javascript and AngularJs.  With the modularity of Angular the repository is structured in a way that logically breaks up each section into individual components such as the sidebar or the apply modal.  Due to this structure, the Career Portal is very simple to customize.
+The career portal is an application that you are able to self host that was built with Javascript and AngularJs.  With the modularity of Angular, the repository is structured in a way that logically breaks up each section into individual components such as the sidebar or the apply modal.  Due to this structure, the Career Portal is very simple to customize.
 
 ## Colors/Look and Feel
 The app was designed to have an easy entry points for common configuration. For example, in the `src/app/index.scss` file lines 6-26 are variables used throughout the app to define colors and the primary font. By changing these values, any reference to those values will get inherited throughout the app. 
