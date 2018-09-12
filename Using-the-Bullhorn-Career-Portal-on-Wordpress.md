@@ -18,7 +18,7 @@ The page is usually located at `[wordpress root]/wp-admin/`
 
 5. Click **Activate**.
 
-   ![Activate](media/ActivatePlugin.PNG)
+   ![Activate](media/ActivatePlugin.png)
 
 6. Next, Navigate to the **Career Portal** page under *Plugins.*  
 
