@@ -34,7 +34,7 @@ In the fields on the page, please enter the corresponding information for your B
 
 ***
 *  Once that is done you will want to add the the `[OSCP]` shortcode to any page to embed the plugin.
-   ![Short Code](media/ShortCode.PNG)
+![Short Code](media/ShortCode.PNG)
 *  Your portal will also be accessible at `[wordpress root]/wp-content/plugins/bullhorn-oscp`
 
 ## Method 2
