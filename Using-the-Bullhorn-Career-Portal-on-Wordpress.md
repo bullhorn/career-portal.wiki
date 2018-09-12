@@ -16,15 +16,15 @@ The page is usually located at `[wordpress root]/wp-admin/`
 
    ![Plugin Search](media/BullhornPlugin.PNG)
 
- 5. Click **Activate**.
+5. Click **Activate**.
 
-    ![Activate](media/ActivatePlugin.PNG)
+   ![Activate](media/ActivatePlugin.PNG)
 
- 6. Next, Navigate to the **Career Portal** page under *Plugins.*  
+6. Next, Navigate to the **Career Portal** page under *Plugins.*  
 
-    ![Wordpress Navigation](media/CareerPortalPage.PNG)
+   ![Wordpress Navigation](media/CareerPortalPage.PNG)
 
- 7. Enter in your Configuration Information.
+7. Enter in your Configuration Information.
 
 In the fields on the page, please enter the corresponding information for your Bullhorn environment that you have received from Bullhorn Support such as corporate token and swimlane.
 
