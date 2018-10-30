@@ -52,40 +52,8 @@ If you require support for a locale not listed here, please submit a **[GitHub i
 
 With the v2.0.0 release, you can elect to solicit self-identification data from your candidates by setting various EEOC parameters ("genderRaceEthnicity," "veteran," "disability") to TRUE in the app.json file. If displayed, these fields will be required, but the respondent can select "I choose not to self identify." We recommend you check the eeoc.json values in the res/en-US folder to ensure they match the values in your Bullhorn field maps.
 
-**Apply with LinkedIn**
 
-Bullhorn Career Portal supports [Apply with LinkedIn](https://developer.linkedin.com/docs/apply-with-linkedin). This feature allows users to apply to jobs with their LinkedIn profile instead of manually uploading a resume. 
-
-Apply with LinkedIn is an optional feature and may be activated at any time. Activating this feature does not preclude users from applying via resume upload if they so choose. If you do not provide
-a value for the `[ CLIENTID HERE ]` configuration token, the Apply with LinkedIn feature will not be activated, and users may still apply via resume upload.
-
-1. To enable this feature, navigate to https://developer.linkedin.com/ and select `My Apps.` If you are not already logged into LinkedIn, you will need to enter your credentials to proceed. Once you are logged in, select `Create Application` to begin your Apply with LinkedIn setup.
-
-2. From the `Create a New Application` page, enter your `Company Name` and `Name` - these fields can contain the same value, but the `Name` field represents what applicants will see when using the App on your portal: “[Name] would like to access some of your LinkedIn info.” 
-
-3. Enter the `Description` of your application as “Apply with LinkedIn for Bullhorn Career Portal.” Supply a square logo meeting the requested specifications, and enter the `Website URL` for your career portal in the format of https://www.domain.com/directory or https://directory.domain.com, referencing the directory to which you will upload the portal.
-
-4. Select “Jobs and Recruiting” for `Application Use` and “Browser Locale Setting” for `Legal Agreement Language,` then specify contact information for your company in the `Business Phone` and `Business Email` fields. Click `Update` to save and proceed.
-
-5. Once the initial application information has been updated, you will be directed to the `Authentication` page, where you will see the `Client ID` at the top. Copy this `Client ID` into your app.json file in place of `[ CLIENTID HERE ]` under the “integrations > linkedin” section. Default Application Permissions on the `Authentication` page should include `r_basicprofile` and `r_emailaddress,` but if these items are not checked, check them and click `Update` at the bottom of the page. 
-
-6. Finally, before you leave the LinkedIn developer site, select the `JavaScript` option in the left side menu to add the Website URL for your career portal to the `Valid SDK Domains` list. Ensure that you click `Add` and then `Update` to save your URL and whitelist it for use. 
-
-To request access to more complete LinkedIn information from your applicants, such as `r_fullprofile` and `r_contactinfo,` send an email as outlined below, replacing the sample values in the message body with your own information. These additional application permissions provide more complete work history and contact information for the applicant when available. 
-
->To: bullhorn@linkedin.com
-
->Subject: Please enable my Client ID for Apply with LinkedIn with Bullhorn
-
-
->Company Name -  ACME Staffing
-
->Contact Full Name - Jane Acme
-
->Contact E-Mail - jane@domain.com
-
->LinkedIn Client ID (API key) - abcd1234
-
+For additional information about the configuration of the app.json file please see our [wiki article on the configuration options available.](https://github.com/bullhorn/career-portal/wiki/Portal-Configuration-Options). 
 
 ###Check your app.json file
 
