@@ -52,12 +52,10 @@ If you require support for a locale not listed here, please submit a **[GitHub i
 
 With the v2.0.0 release, you can elect to solicit self-identification data from your candidates by setting various EEOC parameters ("genderRaceEthnicity," "veteran," "disability") to TRUE in the app.json file. If displayed, these fields will be required, but the respondent can select "I choose not to self identify." We recommend you check the eeoc.json values in the res/en-US folder to ensure they match the values in your Bullhorn field maps.
 
+### Check your app.json file
 
-For additional information about the configuration of the app.json file please see our [wiki article on the configuration options available.](https://github.com/bullhorn/career-portal/wiki/Portal-Configuration-Options). 
+Once configured, your app.json file will look similar to the following. Please note that the brackets in the default file should be removed where you have added values for `corpToken,` `swimlane,` and `clientId.` For additional information about the configuration of the app.json file please see our [wiki article on the configuration options available.](https://github.com/bullhorn/career-portal/wiki/Portal-Configuration-Options). 
 
-###Check your app.json file
-
-Once configured, your app.json file will look similar to the following. Please note that the brackets in the default file should be removed where you have added values for `corpToken,` `swimlane,` and `clientId.`
 
 ![app.json configuration example](media/ConfigExample.png)
 
