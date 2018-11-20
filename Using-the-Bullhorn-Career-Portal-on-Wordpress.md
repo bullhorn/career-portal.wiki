@@ -36,7 +36,7 @@ In the fields on the page, please enter the corresponding information for your B
 
 
 ***
-*  Once that is done you will want to add the the `[OSCP]` shortcode to any page to embed the plugin.
+*  Once that is done you will want to add the the `[oscp]` shortcode to any page to embed the plugin.
 ![Short Code](media/ShortCode.png)
 *  Your portal will also be accessible at `[wordpress root]/wp-content/plugins/bullhorn-oscp`
 
@@ -49,5 +49,5 @@ While these steps are similar to Method 1, this method should only be used to wi
  5. In the top section, upload the plugin file you previously modified.
  6. Navigate to the **Career Portal** page under *Plugins*.  
  7. Enter in your Configuration Information.
- 8. Once that is done you will want to add the the `[OSCP]` shortcode to any page to embed the plugin .
+ 8. Once that is done you will want to add the the `[oscp]` shortcode to any page to embed the plugin .
  9. Your portal will also be accessible at `[wordpress root]/wp-content/plugins/bullhorn-oscp`.
