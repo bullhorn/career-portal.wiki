@@ -10,7 +10,7 @@ The portal uses [sass](https://sass-lang.com/) that is compiled to plain CSS whe
 ## Adding additional Information to your jobs.
 Since the career portal uses AngularJS, to add additional information you will want to take advantage of [interpolation](https://docs.angularjs.org/guide/interpolation).  
 
-To add fields that are not in the default fieldset that is available via the public API you will need to [contact Bullhorn Support](https://help.bullhorn.com/s/article/Contacting-Bullhorn-Support) to make the fields available to you.   Once that is done, you will want to add your new field to the [array of fields in the search service](https://github.com/bullhorn/career-portal/blob/master/src/app/services/search.service.js#L18)
+To add fields that are not in the default fieldset that is available via the public API you will need to [contact Bullhorn Support](https://help.bullhorn.com/s/article/Contacting-Bullhorn-Support) to make the fields available to you.   Once that is done, you will want to add your new field to the [array of fields in the search service](https://github.com/bullhorn/career-portal/blob/master/src/app/services/search/search.service.ts)
 
 
 ## Building
